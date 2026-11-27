@@ -4,11 +4,15 @@
 
 ## 💡 About Me
 
-- 🔹 15+ years working across Linux, DevOps, cloud and reliability engineering.
-- 🔹 Focus on Kubernetes, GitOps with Argo CD, infrastructure as code with Terraform, and observability, from cloud platforms to bare-metal clusters.
-- 🔹 Currently focused on Infrastructure as Code (IaC), observability, and security hardening for on-prem and hybrid environments.
-- 🔹 Passionate about automation, open-source tools, and knowledge sharing.
-- 🔹 Building Internal Developer Platform (IDP) pieces: GitOps delivery, policy as code, secrets management and self-service pipelines.
+ 🔹 15+ years working across Linux, DevOps, cloud and reliability engineering.
+ 
+ 🔹 Focus on Kubernetes, GitOps with Argo CD, infrastructure as code with Terraform, and observability, from cloud platforms to bare-metal clusters.
+ 
+ 🔹 Currently focused on Infrastructure as Code (IaC), observability, and security hardening for on-prem and hybrid environments.
+ 
+ 🔹 Passionate about automation, open-source tools, and knowledge sharing.
+ 
+ 🔹 Building Internal Developer Platform (IDP) pieces: GitOps delivery, policy as code, secrets management and self-service pipelines.
 
 ## 🛠 Technologies & Tools
 
