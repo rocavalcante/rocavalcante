@@ -23,7 +23,7 @@
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rocavalcante&show_icons=true&theme=default" height="170" />
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=rocavalcante&show_icons=true&hide=commits,issues,contribs&theme=default" height="170" />
   <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rocavalcante&layout=compact&theme=default" height="170" />
 </p>
 
